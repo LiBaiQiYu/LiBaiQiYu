@@ -29,28 +29,25 @@ I'm a developer interested in modern web technologies, graphics programming, cre
 <tr>
 <td colspan="2" valign="top">
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/LiBaiQiYu/Seven-Engine/main/docs/assets/branding/seven-engine-banner.jpg" width="100%" alt="Seven-Engine" />
-
-</div>
-
 **01 / SEVEN-ENGINE**
 
 **Universal Realtime Engine · URE**
 
-A real-time 3D / 2.5D / 2D engine built from scratch. Designed with a modular architecture, TypeScript Strict Mode and WebGL2, exploring the boundaries of real-time graphics, simulation and interactive worlds.
+A real-time 3D / 2.5D / 2D engine built from scratch. Designed with a modular architecture, TypeScript Strict Mode and WebGL2, exploring real-time graphics, physical simulation and interactive worlds.
 
-`TypeScript` `WebGL2` `WebGPU` `GLSL` `Rendering` `Physics`
+**CORE SYSTEMS**
 
-<div align="center">
+`Rendering` · `PBR` · `Global Illumination` · `Shadows` · `Refraction` · `Physics` · `Terrain` · `Animation` · `Particles`
 
-<img src="https://raw.githubusercontent.com/LiBaiQiYu/Seven-Engine/main/docs/assets/screenshots/elevation-arena-blackhole.png" width="49%" alt="Black Hole Rendering" />
-<img src="https://raw.githubusercontent.com/LiBaiQiYu/Seven-Engine/main/docs/assets/screenshots/fluid-ocean-coastal.png" width="49%" alt="Fluid Ocean Rendering" />
+**GRAPHICS & SIMULATION**
 
-</div>
+`Black Hole Lensing` · `Optical Cloaking` · `Fluid Water` · `Energy Shields` · `Real-time Lighting`
 
-[GitHub Repository ↗](https://github.com/LiBaiQiYu/Seven-Engine) · [Showcase Gallery ↗](https://github.com/LiBaiQiYu/Seven-Engine#showcase-gallery)
+**TECHNOLOGY**
+
+`TypeScript` `WebGL2` `GLSL` `WebGPU`
+
+[GitHub Repository ↗](https://github.com/LiBaiQiYu/Seven-Engine)
 
 </td>
 </tr>
